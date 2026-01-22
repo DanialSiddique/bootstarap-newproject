@@ -1,0 +1,48 @@
+.navbar{
+       background: linear-gradient(145deg, #DCD6F6,#D4CDF4);
+}
+.carousel-item img{
+height: 80vh;
+}
+.products img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50px;
+    cursor: pointer;
+    padding: 8px;
+}
+.products h1{
+    cursor: pointer;
+    margin-left: 10px;
+}
+.products p{
+    margin-left: 10px;
+}
+.products-h{
+    font-size: 80px;
+    font-weight: 700;
+}
+.nav-item{
+    font-size: 20px;
+    color: black;
+    font-weight: 700;
+}
+.btn{
+    width: 200px;
+    color: black important;
+    background-color: rgb(190, 190, 243);
+    color: white;
+}
+
+/*for about box*/
+.roud{
+    border-radius: 50%;
+}
+.footer{   
+    
+       background: linear-gradient(145deg, #DCD6F6,#D4CDF4);
+    color: black;
+}
+.footer ul li{
+    list-style: none;
+}
